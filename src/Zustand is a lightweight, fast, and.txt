@@ -1,0 +1,12 @@
+Zustand is a lightweight, fast, and simple state management library for React apps. Think of it as a central "store" for your app’s data, where you can read and update values easily. Unlike heavier tools like Redux, Zustand doesn’t require wrapping your app in a Provider or writing actions and reducers. Instead, you create a store using a simple create function and use a custom React hook (like useStore) to access and update state.
+
+React Flow is a powerful, open-source React library that lets you build interactive diagrams, flowcharts, and node-based editors directly in your web applications.
+
+NetworkX is a Python library that helps you work with graphs—mathematical structures used to model relationships between things. Think of a graph as a network made of nodes (also called vertices) and edges (the connections between nodes). 
+
+
+FastAPI is a modern, fast, and easy-to-use Python web framework designed specifically for building APIs (Application Programming Interfaces). It helps developers create web services quickly and efficiently by using Python’s type hints to automatically validate data, generate interactive documentation, and reduce coding errors. 
+
+Pydantic is a Python library that makes it easy to validate and parse data using type hints.  It helps ensure your data is correct before you use it, catching errors early. 
+
+Instead of writing lots of manual checks like if not isinstance(age, int):, you define a data model using Python’s type hints. Pydantic automatically checks if incoming data matches your expected structure and types. For example, if you expect an integer but get a string, Pydantic will convert it (if possible) or raise a clear error. 
